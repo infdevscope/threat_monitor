@@ -1,0 +1,28 @@
+{"timestamp":"2024-01-15T10:00:01.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"example.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:02.000000+0000","event_type":"dns","src_ip":"192.168.1.10","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"cdn.example.net","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:03.000000+0000","event_type":"dns","src_ip":"192.168.1.11","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"news.local","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:04.000000+0000","event_type":"dns","src_ip":"192.168.1.30","dest_ip":"1.1.1.1","dns":{"query":[{"rrname":"cdn.example.net","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:10.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"abc123.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:11.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"def456.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:12.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"ghi789.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:13.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"jkl012.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:14.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"mno345.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:15.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"pqr678.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:16.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"stu901.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:17.000000+0000","event_type":"dns","src_ip":"203.0.113.5","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"vwx234.tunnel.evil.com","type":"TXT"}]}}
+{"timestamp":"2024-01-15T10:00:20.000000+0000","event_type":"alert","src_ip":"203.0.113.5","dest_ip":"192.168.1.10","alert":{"signature":"ET MALWARE Cobalt Strike Beacon","category":"Malware","severity":1}}
+{"timestamp":"2024-01-15T10:00:21.000000+0000","event_type":"alert","src_ip":"203.0.113.5","dest_ip":"192.168.1.11","alert":{"signature":"ET MALWARE DNS Exfiltration","category":"Malware","severity":1}}
+{"timestamp":"2024-01-15T10:00:30.000000+0000","event_type":"dns","src_ip":"198.51.100.7","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"scan1.evil.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:31.000000+0000","event_type":"dns","src_ip":"198.51.100.7","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"scan2.evil.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:32.000000+0000","event_type":"dns","src_ip":"198.51.100.7","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"scan3.evil.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:35.000000+0000","event_type":"alert","src_ip":"198.51.100.7","dest_ip":"192.168.1.20","alert":{"signature":"ET SCAN Nmap SYN Scan","category":"Attempted Recon","severity":2}}
+{"timestamp":"2024-01-15T10:00:36.000000+0000","event_type":"alert","src_ip":"198.51.100.7","dest_ip":"192.168.1.21","alert":{"signature":"ET SCAN Potential SSH Scan","category":"Attempted Recon","severity":2}}
+{"timestamp":"2024-01-15T10:00:37.000000+0000","event_type":"alert","src_ip":"198.51.100.7","dest_ip":"192.168.1.22","alert":{"signature":"ET SCAN Port Sweep","category":"Attempted Recon","severity":2}}
+{"timestamp":"2024-01-15T10:00:40.000000+0000","event_type":"dns","src_ip":"10.0.0.15","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"probe1.evil.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:41.000000+0000","event_type":"dns","src_ip":"10.0.0.15","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"probe2.evil.com","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:45.000000+0000","event_type":"alert","src_ip":"10.0.0.15","dest_ip":"192.168.1.25","alert":{"signature":"ET SCAN Suspicious inbound to mySQL port","category":"Attempted Recon","severity":2}}
+{"timestamp":"2024-01-15T10:00:50.000000+0000","event_type":"dns","src_ip":"192.168.1.50","dest_ip":"198.51.100.99","dns":{"query":[{"rrname":"suspicious.top","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:51.000000+0000","event_type":"alert","src_ip":"192.168.1.50","dest_ip":"198.51.100.99","alert":{"signature":"ET INFO Observed DNS Query to .top TLD","category":"Potentially Bad Traffic","severity":2}}
+{"timestamp":"2024-01-15T10:00:55.000000+0000","event_type":"dns","src_ip":"192.168.1.77","dest_ip":"8.8.8.8","dns":{"query":[{"rrname":"internal.corp.local","type":"A"}]}}
+{"timestamp":"2024-01-15T10:00:56.000000+0000","event_type":"alert","src_ip":"192.168.1.77","dest_ip":"198.51.100.200","alert":{"signature":"ET INFO Observed Outbound Connection","category":"","severity":2}}
+{"timestamp":"2024-01-15T10:01:00.000000+0000","event_type":"alert","src_ip":"198.51.100.42","dest_ip":"192.168.1.30","alert":{"signature":"ET POLICY Cleartext Password","category":"Potential Corporate Privacy Violation","severity":3}}
