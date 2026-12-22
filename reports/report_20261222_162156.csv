@@ -1,0 +1,6 @@
+src_ip,alert_count,min_severity,dns_freq,vt_malicious,max_cvss,risk_score,risk_level
+203.0.113.5,2,1,8,0,10.0,58.0,high
+198.51.100.7,3,2,3,0,10.0,49.0,medium
+10.0.0.15,1,2,2,0,10.0,48.0,medium
+192.168.1.50,1,2,1,1,10.0,50.0,high
+192.168.1.77,1,2,1,0,0.0,7.0,low

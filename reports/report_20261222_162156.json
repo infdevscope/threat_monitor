@@ -1,0 +1,706 @@
+{
+  "generated_at": "2026-12-22T16:21:56.700443+00:00",
+  "config": {
+    "log_file": "data/eve.json",
+    "cvss_threshold": 7.0,
+    "dns_threshold": 5
+  },
+  "summary": {
+    "total_events": 28,
+    "alerts": 8,
+    "threats": 5,
+    "by_risk_level": {
+      "low": 1,
+      "medium": 2,
+      "high": 2,
+      "critical": 0
+    }
+  },
+  "threats": [
+    {
+      "src_ip": "203.0.113.5",
+      "alerts": [
+        {
+          "timestamp": "2024-01-15T10:00:20.000000+0000",
+          "src_ip": "203.0.113.5",
+          "dest_ip": "192.168.1.10",
+          "signature": "ET MALWARE Cobalt Strike Beacon",
+          "category": "Malware",
+          "severity": 1
+        },
+        {
+          "timestamp": "2024-01-15T10:00:21.000000+0000",
+          "src_ip": "203.0.113.5",
+          "dest_ip": "192.168.1.11",
+          "signature": "ET MALWARE DNS Exfiltration",
+          "category": "Malware",
+          "severity": 1
+        }
+      ],
+      "alert_count": 2,
+      "min_severity": 1,
+      "dns_freq": 8,
+      "vt_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 38,
+        "harmless": 54,
+        "timeout": 0
+      },
+      "vt_malicious": 0,
+      "matched_cves": [
+        {
+          "id": "NMAP:HTTP-MALWARE-HOST.NSE",
+          "title": "http-malware-host NSE Script",
+          "cvss": 10.0,
+          "published": "2009-09-16T14:15:13"
+        },
+        {
+          "id": "SMNTC-1327",
+          "title": "SA97 : Malware Analysis Appliance VM Escape",
+          "cvss": 9.0,
+          "published": "2015-06-30T08:00:00"
+        },
+        {
+          "id": "PATCHSTACK:1CF7291FC2838F4B13EF6EBD3DAF8D56",
+          "title": "WordPress Malware Scanner Plugin <= 4.7.2 is vulnerable to SQL Injection",
+          "cvss": 7.6,
+          "published": "2024-02-12T00:00:00"
+        },
+        {
+          "id": "PATCHSTACK:A1441AC7492CC7AA20198C3FFDFFEF7C",
+          "title": "WordPress Malware Scanner Plugin <= 4.7.2 is vulnerable to Privilege Escalation",
+          "cvss": 9.8,
+          "published": "2024-03-13T00:00:00"
+        },
+        {
+          "id": "BDU:2023-02135",
+          "title": "IObit Malware Fighter IMCameraProtect.sys Privilege Escalation",
+          "cvss": 7.8,
+          "published": "2023-04-20T00:00:00"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-INQUEST-MALWARE-SAMPLES",
+          "title": "malware-samples",
+          "cvss": 7.8,
+          "published": "2026-08-25T20:50:24"
+        },
+        {
+          "id": "CVE-2018-6625",
+          "title": "CVE-2018-6625",
+          "cvss": 7.8,
+          "published": "2018-02-05T18:00:00"
+        },
+        {
+          "id": "CVE-2018-5714",
+          "title": "CVE-2018-5714",
+          "cvss": 7.8,
+          "published": "2018-01-16T19:00:00"
+        },
+        {
+          "id": "CVE-2018-5713",
+          "title": "CVE-2018-5713",
+          "cvss": 7.8,
+          "published": "2018-01-16T19:00:00"
+        },
+        {
+          "id": "SMNTC-1341",
+          "title": "SA106 : MySQL Vulnerabilities October 2015",
+          "cvss": 7.2,
+          "published": "2015-12-17T08:00:00"
+        },
+        {
+          "id": "BDU:2021-03065",
+          "title": "Microsoft Windows Defender Code Execution",
+          "cvss": 7.8,
+          "published": "2021-06-16T00:00:00"
+        },
+        {
+          "id": "CVE-2016-10717",
+          "title": "CVE-2016-10717",
+          "cvss": 7.8,
+          "published": "2018-03-21T21:00:00"
+        },
+        {
+          "id": "CVE-2018-6627",
+          "title": "CVE-2018-6627",
+          "cvss": 7.8,
+          "published": "2018-02-05T18:00:00"
+        },
+        {
+          "id": "AKB:8B4023DB-CCF6-4518-B332-820FE8AD2AAE",
+          "title": "CVE-2016-20059",
+          "cvss": 8.5,
+          "published": "2026-04-04T13:51:02"
+        },
+        {
+          "id": "BDU:2025-16385",
+          "title": "Malcure Malware Scanner Plugin Code Execution",
+          "cvss": 8.5,
+          "published": "2025-12-26T00:00:00"
+        },
+        {
+          "id": "CVE-2019-7651",
+          "title": "CVE-2019-7651",
+          "cvss": 7.5,
+          "published": "2019-02-08T22:00:00"
+        },
+        {
+          "id": "PATCHSTACK:086287AFFAEB33ADB527A8D9B31F0AF0",
+          "title": "WordPress Malcure Malware Shield — Removal, Repair, Monitor plugin < 19.9.7 - Multisite Subsite Admin+ Arbitrary File Write and Deletion vulnerability",
+          "cvss": 7.2,
+          "published": "2026-09-28T13:01:18"
+        },
+        {
+          "id": "AKB:7E4F53F2-0B0F-460D-84BE-DEA6A0568F79",
+          "title": "CVE-2026-55011",
+          "cvss": 7.8,
+          "published": "2026-07-14T17:05:03"
+        },
+        {
+          "id": "AKB:39E66191-F68B-4891-B650-39743E731EC9",
+          "title": "CVE-2026-55012",
+          "cvss": 7.8,
+          "published": "2026-07-14T17:05:03"
+        },
+        {
+          "id": "AKB:37FF97A4-CF3A-41CE-9DDD-6019A8BA68D8",
+          "title": "CVE-2026-41091",
+          "cvss": 7.8,
+          "published": "2026-05-20T13:09:13"
+        }
+      ],
+      "max_cvss": 10.0,
+      "risk_score": 58.0,
+      "risk_level": "high"
+    },
+    {
+      "src_ip": "198.51.100.7",
+      "alerts": [
+        {
+          "timestamp": "2024-01-15T10:00:35.000000+0000",
+          "src_ip": "198.51.100.7",
+          "dest_ip": "192.168.1.20",
+          "signature": "ET SCAN Nmap SYN Scan",
+          "category": "Attempted Recon",
+          "severity": 2
+        },
+        {
+          "timestamp": "2024-01-15T10:00:36.000000+0000",
+          "src_ip": "198.51.100.7",
+          "dest_ip": "192.168.1.21",
+          "signature": "ET SCAN Potential SSH Scan",
+          "category": "Attempted Recon",
+          "severity": 2
+        },
+        {
+          "timestamp": "2024-01-15T10:00:37.000000+0000",
+          "src_ip": "198.51.100.7",
+          "dest_ip": "192.168.1.22",
+          "signature": "ET SCAN Port Sweep",
+          "category": "Attempted Recon",
+          "severity": 2
+        }
+      ],
+      "alert_count": 3,
+      "min_severity": 2,
+      "dns_freq": 3,
+      "vt_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 38,
+        "harmless": 54,
+        "timeout": 0
+      },
+      "vt_malicious": 0,
+      "matched_cves": [
+        {
+          "id": "E9B0AEBB-5138-50BF-8922-2D87E3C046DD",
+          "title": "Exploit for CVE-2007-2447",
+          "cvss": 10.0,
+          "published": "2025-09-13T11:50:56"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-EXDEV994-CVE-2026-111058-CVE-2026-111057-MERCURY-RCE",
+          "title": "CVE-2026-111058-CVE-2026-111057-mercury-rce",
+          "cvss": 10.0,
+          "published": "2026-11-12T00:46:25"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-VAIBHAVKRISHNA12004-UBUNTU-PRIVESC-LAB",
+          "title": "ubuntu-privesc-lab",
+          "cvss": 7.8,
+          "published": "2026-08-25T20:23:04"
+        },
+        {
+          "id": "THREATPOST:6217EE5FFCAC0F9569A0994982BB3510",
+          "title": "Cisco Confirms Critical Firewall Software Bug Is Under Attack",
+          "cvss": 10.0,
+          "published": "2018-02-09T13:06:34"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-SENTURKSELIM-AM-I-INFECTED",
+          "title": "Am-I-Infected",
+          "cvss": 9.8,
+          "published": "2026-12-09T11:10:41"
+        },
+        {
+          "id": "8124CEFC-E02F-5BB8-95E3-801916007113",
+          "title": "Exploit for Authentication Bypass Using an Alternate Path or Channel in Connectwise Screenconnect",
+          "cvss": 10.0,
+          "published": "2026-08-14T22:45:22"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ANWAY8090-TRYHACKME-ICE-LAB-",
+          "title": "Tryhackme-ice-lab-",
+          "cvss": 7.5,
+          "published": "2026-12-06T18:55:50"
+        },
+        {
+          "id": "THREATPOST:44942C746E9FFDC2F783FA19F0AFD348",
+          "title": "Follina Exploited by State-Sponsored Hackers",
+          "cvss": 9.3,
+          "published": "2022-06-07T12:45:00"
+        },
+        {
+          "id": "7D18D33A-EB04-5EED-AE09-4481C58B1CFE",
+          "title": "Exploit for Path Traversal in F5 Big-Ip_Access_Policy_Manager",
+          "cvss": 10.0,
+          "published": "2026-08-20T11:08:40"
+        },
+        {
+          "id": "DD98E849-0156-52FB-B80C-F277A7BA6409",
+          "title": "wazuh-soc-threat-detection-lab",
+          "cvss": 10.0,
+          "published": "2026-12-07T05:50:28"
+        },
+        {
+          "id": "4D0D6DA2-F214-5382-85C5-5916A673AE9F",
+          "title": "Exploit for Improper Input Validation in Microsoft",
+          "cvss": 9.8,
+          "published": "2026-08-05T04:26:30"
+        },
+        {
+          "id": "9B5D787A-D71B-5D5F-8B73-2CDE93977663",
+          "title": "Exploit for CVE-2026-109618",
+          "cvss": 9.2,
+          "published": "2026-10-21T19:49:37"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ABRAXAS-PHP-STALE-GLOBAL-UAF",
+          "title": "php-stale-global-uaf",
+          "cvss": 9.8,
+          "published": "2026-10-24T23:45:29"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-OMARMAHMOUD1024-TRYHACKME-MONIKERLINK-WRITEUP",
+          "title": "tryhackme-monikerlink-writeup",
+          "cvss": 9.8,
+          "published": "2026-08-25T20:52:51"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ABRAXAS-PHP-OOM-LONGJMP",
+          "title": "php-oom-longjmp",
+          "cvss": 9.8,
+          "published": "2026-10-24T23:45:29"
+        },
+        {
+          "id": "GHSA-993G-76C3-P5M4",
+          "title": "PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes",
+          "cvss": 8.8,
+          "published": "2026-06-15T19:28:41"
+        },
+        {
+          "id": "D50C3408-1392-506F-A73B-0B29366E8122",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-24T03:31:26"
+        },
+        {
+          "id": "6CD62BD1-421B-5F7B-BDD2-D9B85D4A17BB",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-23T08:30:30"
+        },
+        {
+          "id": "6D91759B-5EB6-50AA-A724-1A511EFC910F",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-24T03:31:26"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-MFARSHAD-ABDULLAH-KHAN-CVE-2025-53770-RESEARCH",
+          "title": "cve-2025-53770-research",
+          "cvss": 9.8,
+          "published": "2026-08-25T20:52:56"
+        }
+      ],
+      "max_cvss": 10.0,
+      "risk_score": 49.0,
+      "risk_level": "medium"
+    },
+    {
+      "src_ip": "10.0.0.15",
+      "alerts": [
+        {
+          "timestamp": "2024-01-15T10:00:45.000000+0000",
+          "src_ip": "10.0.0.15",
+          "dest_ip": "192.168.1.25",
+          "signature": "ET SCAN Suspicious inbound to mySQL port",
+          "category": "Attempted Recon",
+          "severity": 2
+        }
+      ],
+      "alert_count": 1,
+      "min_severity": 2,
+      "dns_freq": 2,
+      "vt_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 36,
+        "harmless": 56,
+        "timeout": 0
+      },
+      "vt_malicious": 0,
+      "matched_cves": [
+        {
+          "id": "E9B0AEBB-5138-50BF-8922-2D87E3C046DD",
+          "title": "Exploit for CVE-2007-2447",
+          "cvss": 10.0,
+          "published": "2025-09-13T11:50:56"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-EXDEV994-CVE-2026-111058-CVE-2026-111057-MERCURY-RCE",
+          "title": "CVE-2026-111058-CVE-2026-111057-mercury-rce",
+          "cvss": 10.0,
+          "published": "2026-11-12T00:46:25"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-VAIBHAVKRISHNA12004-UBUNTU-PRIVESC-LAB",
+          "title": "ubuntu-privesc-lab",
+          "cvss": 7.8,
+          "published": "2026-08-25T20:23:04"
+        },
+        {
+          "id": "THREATPOST:6217EE5FFCAC0F9569A0994982BB3510",
+          "title": "Cisco Confirms Critical Firewall Software Bug Is Under Attack",
+          "cvss": 10.0,
+          "published": "2018-02-09T13:06:34"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-SENTURKSELIM-AM-I-INFECTED",
+          "title": "Am-I-Infected",
+          "cvss": 9.8,
+          "published": "2026-12-09T11:10:41"
+        },
+        {
+          "id": "8124CEFC-E02F-5BB8-95E3-801916007113",
+          "title": "Exploit for Authentication Bypass Using an Alternate Path or Channel in Connectwise Screenconnect",
+          "cvss": 10.0,
+          "published": "2026-08-14T22:45:22"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ANWAY8090-TRYHACKME-ICE-LAB-",
+          "title": "Tryhackme-ice-lab-",
+          "cvss": 7.5,
+          "published": "2026-12-06T18:55:50"
+        },
+        {
+          "id": "THREATPOST:44942C746E9FFDC2F783FA19F0AFD348",
+          "title": "Follina Exploited by State-Sponsored Hackers",
+          "cvss": 9.3,
+          "published": "2022-06-07T12:45:00"
+        },
+        {
+          "id": "7D18D33A-EB04-5EED-AE09-4481C58B1CFE",
+          "title": "Exploit for Path Traversal in F5 Big-Ip_Access_Policy_Manager",
+          "cvss": 10.0,
+          "published": "2026-08-20T11:08:40"
+        },
+        {
+          "id": "DD98E849-0156-52FB-B80C-F277A7BA6409",
+          "title": "wazuh-soc-threat-detection-lab",
+          "cvss": 10.0,
+          "published": "2026-12-07T05:50:28"
+        },
+        {
+          "id": "4D0D6DA2-F214-5382-85C5-5916A673AE9F",
+          "title": "Exploit for Improper Input Validation in Microsoft",
+          "cvss": 9.8,
+          "published": "2026-08-05T04:26:30"
+        },
+        {
+          "id": "9B5D787A-D71B-5D5F-8B73-2CDE93977663",
+          "title": "Exploit for CVE-2026-109618",
+          "cvss": 9.2,
+          "published": "2026-10-21T19:49:37"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ABRAXAS-PHP-STALE-GLOBAL-UAF",
+          "title": "php-stale-global-uaf",
+          "cvss": 9.8,
+          "published": "2026-10-24T23:45:29"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-OMARMAHMOUD1024-TRYHACKME-MONIKERLINK-WRITEUP",
+          "title": "tryhackme-monikerlink-writeup",
+          "cvss": 9.8,
+          "published": "2026-08-25T20:52:51"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-ABRAXAS-PHP-OOM-LONGJMP",
+          "title": "php-oom-longjmp",
+          "cvss": 9.8,
+          "published": "2026-10-24T23:45:29"
+        },
+        {
+          "id": "GHSA-993G-76C3-P5M4",
+          "title": "PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes",
+          "cvss": 8.8,
+          "published": "2026-06-15T19:28:41"
+        },
+        {
+          "id": "D50C3408-1392-506F-A73B-0B29366E8122",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-24T03:31:26"
+        },
+        {
+          "id": "6CD62BD1-421B-5F7B-BDD2-D9B85D4A17BB",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-23T08:30:30"
+        },
+        {
+          "id": "6D91759B-5EB6-50AA-A724-1A511EFC910F",
+          "title": "Exploit for Improperly Controlled Sequential Memory Allocation in Php",
+          "cvss": 9.8,
+          "published": "2026-10-24T03:31:26"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-MFARSHAD-ABDULLAH-KHAN-CVE-2025-53770-RESEARCH",
+          "title": "cve-2025-53770-research",
+          "cvss": 9.8,
+          "published": "2026-08-25T20:52:56"
+        }
+      ],
+      "max_cvss": 10.0,
+      "risk_score": 48.0,
+      "risk_level": "medium"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "alerts": [
+        {
+          "timestamp": "2024-01-15T10:00:51.000000+0000",
+          "src_ip": "192.168.1.50",
+          "dest_ip": "198.51.100.99",
+          "signature": "ET INFO Observed DNS Query to .top TLD",
+          "category": "Potentially Bad Traffic",
+          "severity": 2
+        }
+      ],
+      "alert_count": 1,
+      "min_severity": 2,
+      "dns_freq": 1,
+      "vt_stats": {
+        "malicious": 1,
+        "suspicious": 0,
+        "undetected": 36,
+        "harmless": 55,
+        "timeout": 0
+      },
+      "vt_malicious": 1,
+      "matched_cves": [
+        {
+          "id": "3399B834-8492-5C0C-AA14-7F120BA37AF6",
+          "title": "Exploit for CVE-2021-1675",
+          "cvss": 9.3,
+          "published": "2021-07-02T16:44:24"
+        },
+        {
+          "id": "KITPLOIT:TOOLS-GITHUB-CORELIGHT-CVE-2021-1675",
+          "title": "CVE-2021-1675",
+          "cvss": 9.3,
+          "published": "2026-08-25T16:30:13"
+        },
+        {
+          "id": "PT-2018-8600",
+          "title": "PT-2018-8600",
+          "cvss": 7.5,
+          "published": "2018-01-17T00:00:00"
+        },
+        {
+          "id": "OPENSSL_CCS.NASL",
+          "title": "OpenSSL 'ChangeCipherSpec' MiTM Potential Vulnerability",
+          "cvss": 7.4,
+          "published": "2014-06-05T00:00:00"
+        },
+        {
+          "id": "EULEROS_SA-2019-1926.NASL",
+          "title": "EulerOS Virtualization for ARM 64 3.0.2.0 : kernel (EulerOS-SA-2019-1926)",
+          "cvss": 10.0,
+          "published": "2019-09-17T00:00:00"
+        },
+        {
+          "id": "CENTOS_RHSA-2020-1016.NASL",
+          "title": "CentOS 7 : kernel (RHSA-2020:1016)",
+          "cvss": 9.8,
+          "published": "2020-04-10T00:00:00"
+        },
+        {
+          "id": "EULEROS_SA-2019-1556.NASL",
+          "title": "EulerOS Virtualization 3.0.1.0 : ntp (EulerOS-SA-2019-1556)",
+          "cvss": 9.8,
+          "published": "2019-05-14T00:00:00"
+        },
+        {
+          "id": "TRELLIX:EDEC669BF316D16ED5B56A35A2CCBEEA",
+          "title": "CVE-2020-16898: Bad Neighbor | McAfee Blogs",
+          "cvss": 8.8,
+          "published": "2020-10-13T00:00:00"
+        },
+        {
+          "id": "TRELLIX:18CC3E9836D4A9DC5F2903F6751C0D7B",
+          "title": "CVE-2020-16898: Bad Neighbor | McAfee Blogs",
+          "cvss": 8.8,
+          "published": "2020-10-13T00:00:00"
+        },
+        {
+          "id": "THN:5AE70C9DED066F6C02A0AA355A006BFF",
+          "title": "Cisco Issues Warning Over IOS XR Zero-Day Flaw Being Targeted in the Wild",
+          "cvss": 8.6,
+          "published": "2020-09-01T07:39:00"
+        },
+        {
+          "id": "SUSE_SU-2013-0306-1.NASL",
+          "title": "SUSE SLES10 Security Update : Mozilla Firefox (SUSE-SU-2013:0306-1)",
+          "cvss": 9.3,
+          "published": "2015-05-20T00:00:00"
+        },
+        {
+          "id": "EULEROS_SA-2021-1604.NASL",
+          "title": "EulerOS Virtualization 2.9.1 : kernel (EulerOS-SA-2021-1604)",
+          "cvss": 9.8,
+          "published": "2021-03-10T00:00:00"
+        },
+        {
+          "id": "EULEROS_SA-2026-3566.NASL",
+          "title": "EulerOS Virtualization 2.11.0 : unbound (EulerOS-SA-2026-3566)",
+          "cvss": 10.0,
+          "published": "2026-09-18T00:00:00"
+        },
+        {
+          "id": "EULEROS_SA-2026-3478.NASL",
+          "title": "EulerOS Virtualization 2.11.1 : unbound (EulerOS-SA-2026-3478)",
+          "cvss": 10.0,
+          "published": "2026-09-18T00:00:00"
+        },
+        {
+          "id": "THN:44968C989E8FAA9553813B59B28EB1A0",
+          "title": "Cisco Issues Warning Over IOS XR Zero-Day Flaw Being Targeted in the Wild",
+          "cvss": 8.6,
+          "published": "2020-09-01T07:39:00"
+        },
+        {
+          "id": "IMPERVABLOG:D1F1D344B2FD670184AA4FB99A50BD1B",
+          "title": "Why Attackers Target the Government Industry",
+          "cvss": 9.3,
+          "published": "2023-05-09T14:47:17"
+        },
+        {
+          "id": "OPENSUSE-2026-20810-1.NASL",
+          "title": "openSUSE 16 Security Update : apache2 (openSUSE-SU-2026:20810-1)",
+          "cvss": 9.1,
+          "published": "2026-05-29T00:00:00"
+        },
+        {
+          "id": "SUSE_11_FIREFOX-201301-130110.NASL",
+          "title": "SuSE 11.2 Security Update : MozillaFirefox (SAT Patch Number 7224)",
+          "cvss": 10.0,
+          "published": "2013-01-25T00:00:00"
+        },
+        {
+          "id": "SUSE_FIREFOX-201301-8426.NASL",
+          "title": "SuSE 10 Security Update : MozillaFirefox (ZYPP Patch Number 8426)",
+          "cvss": 10.0,
+          "published": "2013-01-20T00:00:00"
+        },
+        {
+          "id": "THREATPOST:43B03902EBB289EABEA3B61E32BF7B7B",
+          "title": "Osiris Banking Trojan Displays Modern Malware Innovation",
+          "cvss": 9.3,
+          "published": "2018-09-12T16:12:55"
+        }
+      ],
+      "max_cvss": 10.0,
+      "risk_score": 50.0,
+      "risk_level": "high"
+    },
+    {
+      "src_ip": "192.168.1.77",
+      "alerts": [
+        {
+          "timestamp": "2024-01-15T10:00:56.000000+0000",
+          "src_ip": "192.168.1.77",
+          "dest_ip": "198.51.100.200",
+          "signature": "ET INFO Observed Outbound Connection",
+          "category": "",
+          "severity": 2
+        }
+      ],
+      "alert_count": 1,
+      "min_severity": 2,
+      "dns_freq": 1,
+      "vt_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 36,
+        "harmless": 56,
+        "timeout": 0
+      },
+      "vt_malicious": 0,
+      "matched_cves": [],
+      "max_cvss": 0.0,
+      "risk_score": 7.0,
+      "risk_level": "low"
+    }
+  ],
+  "responses": [
+    {
+      "src_ip": "203.0.113.5",
+      "risk_level": "high",
+      "risk_score": 58.0,
+      "action": "notify",
+      "timestamp": "2026-12-22T16:21:56.136550+00:00"
+    },
+    {
+      "src_ip": "198.51.100.7",
+      "risk_level": "medium",
+      "risk_score": 49.0,
+      "action": "log_warning",
+      "timestamp": "2026-12-22T16:21:56.136550+00:00"
+    },
+    {
+      "src_ip": "10.0.0.15",
+      "risk_level": "medium",
+      "risk_score": 48.0,
+      "action": "log_warning",
+      "timestamp": "2026-12-22T16:21:56.136550+00:00"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "risk_level": "high",
+      "risk_score": 50.0,
+      "action": "notify",
+      "timestamp": "2026-12-22T16:21:56.136550+00:00"
+    },
+    {
+      "src_ip": "192.168.1.77",
+      "risk_level": "low",
+      "risk_score": 7.0,
+      "action": "log_only",
+      "timestamp": "2026-12-22T16:21:56.136550+00:00"
+    }
+  ]
+}
